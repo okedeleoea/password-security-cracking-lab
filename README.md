@@ -16,7 +16,7 @@ To show how weak passwords, when hashed with unsalted SHA-256, are highly vulner
 
 ## Repository Structure
 
-password-security-simulation/ ├── README.md ├── hashes/ │   └── weak_passwords_hashes.txt ├── wordlists/ │   └── common_passwords.txt ├── scripts/ │   ├── generate_hashes.sh │   └── crack_passwords.sh ├── screenshots/ │   ├── hash_generation.png │   ├── john_execution.png │   └── cracked_passwords.png └── docs/ └── report.pdf
+password-security-simulation/ ├── README.md ├── hashes/ │   └── weak_passwords_hashes.txt ├── wordlists/ │   └── common_passwords.txt ├── scripts/ │   ├── generate_hashes.sh │   └── crack_passwords.sh │   ├── hash_generation.png │   ├── john_execution.png │   └── cracked_passwords.png └── docs/ └── report.pdf
 
 - **`hashes/`** – stores the hashed passwords (`weak_passwords_hashes.txt`).
 - **`wordlists/`** – contains password lists for dictionary attacks (`common_passwords.txt`).
@@ -125,8 +125,7 @@ WORDLIST="../wordlists/common_passwords.txt"
 john --format=Raw-SHA256 --wordlist=$WORDLIST $HASH_FILE
 john --show $HASH_FILE
 
-### Screenshots 
-
+---
 
 ### License
 This project is licensed under the MIT lincense.
