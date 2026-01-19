@@ -125,7 +125,27 @@ WORDLIST="../wordlists/common_passwords.txt"
 john --format=Raw-SHA256 --wordlist=$WORDLIST $HASH_FILE
 john --show $HASH_FILE
 
+<<<<<<< HEAD
 ---
+=======
+
+### Screenshots 
+
+## 🔐 Password Hashing Process
+
+![SHA-256 hashing example](screenshots/hashing.png)
+
+## 💥 Password Cracking with Hashcat
+
+![Hashcat cracking process](screenshots/hashcat-crack.png)
+
+![Cracked password results](screenshots/hashcat-results.png)
+
+<p align="center">
+  <img src="screenshots/hashing.png" width="45%">
+  <img src="screenshots/hashcat-crack.png" width="45%">
+</p>
+>>>>>>> 85f8c57 (Update README with screenshots)
 
 ### License
 This project is licensed under the MIT lincense.
