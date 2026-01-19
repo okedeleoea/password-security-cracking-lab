@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Generate SHA256 hashes from a list of passwords
+INPUT_FILE="../wordlists/common_passwords.txt"
+OUTPUT_FILE="../hashes/weak_passwords_hashes.txt"
+
+> $OUTPUT_FILE  # clear file if it exists
+
+while read -r password; do
+    echo -n "$password" | openssl dgst -sha256 | awk '{print $2}' >> $OUTPUT_FILE
+done < $INPUT_FILE
+
+echo "Hashes generated in $OUTPUT_FILE"
